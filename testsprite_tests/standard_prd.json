@@ -1,0 +1,16 @@
+{
+  "projectName": "Sistema de Citas Medicas",
+  "description": "Aplicación frontend para gestionar citas médicas de pacientes con login mock, dashboard responsive y operaciones de creación y eliminación de citas.",
+  "requirements": [
+    {
+      "id": "auth",
+      "title": "Login del paciente",
+      "description": "El paciente debe poder iniciar sesión con credenciales mock y acceder al dashboard."
+    },
+    {
+      "id": "appointments",
+      "title": "Gestión de citas",
+      "description": "El paciente debe poder ver, crear y eliminar citas médicas desde el dashboard."
+    }
+  ]
+}

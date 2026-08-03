@@ -1,0 +1,56 @@
+version: "2"
+type: frontend
+tech_stack:
+  - React
+  - TypeScript
+  - Vite
+  - Tailwind CSS
+  - TanStack Query
+routes:
+  - path: /
+    file: src/App.tsx
+    auth_required: false
+    description: Landing page that shows the login form when unauthenticated and the patient dashboard when authenticated
+features:
+  - name: Patient login
+    description: Login with mock credentials for a patient user
+    files:
+      - src/features/auth/components/LoginForm.tsx
+      - src/features/auth/hooks/useAuth.ts
+      - src/features/auth/api/mockAuth.ts
+    entry_route: /
+    user_interactions:
+      - Fill email input field
+      - Fill password input field
+      - Click the login button
+      - See the dashboard after successful authentication
+    api_calls:
+      - method: mock
+        endpoint: loginMock
+    auth_required: false
+  - name: View and manage appointments
+    description: Display patient appointments and allow creation and deletion through the dashboard
+    files:
+      - src/features/patient/components/Dashboard.tsx
+      - src/features/patient/components/CreateAppointmentForm.tsx
+      - src/features/patient/components/AppointmentCard.tsx
+      - src/features/patient/hooks/usePatientData.ts
+      - src/features/patient/api/mockPatient.ts
+    entry_route: /
+    user_interactions:
+      - View summary cards
+      - Create a new appointment using the form
+      - Delete an appointment using the delete action
+      - See appointment state updates on the dashboard
+    api_calls:
+      - method: mock
+        endpoint: getPatientAppointments
+      - method: mock
+        endpoint: createPatientAppointment
+      - method: mock
+        endpoint: deletePatientAppointment
+    auth_required: true
+known_limitations:
+  - issue: Authentication and appointments are mock-only and not backed by a real backend
+    location: src/features/auth/api/mockAuth.ts
+    impact: Login and appointment operations are simulated for UI development only

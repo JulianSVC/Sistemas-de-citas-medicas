@@ -1,0 +1,39 @@
+[
+  {
+    "id": "login-flow",
+    "title": "Login and dashboard access",
+    "description": "Verify a patient can log in with the mock credentials and reach the dashboard",
+    "steps": [
+      "Open the application at /",
+      "Verify the login form is visible",
+      "Fill the email field with ana.garcia@example.com",
+      "Fill the password field with 123456",
+      "Click the login button",
+      "Verify the patient dashboard is visible"
+    ]
+  },
+  {
+    "id": "create-appointment-flow",
+    "title": "Create a new appointment",
+    "description": "Verify a patient can create a new appointment from the dashboard",
+    "steps": [
+      "Open the application at /",
+      "Log in with ana.garcia@example.com and 123456",
+      "Fill the create appointment form with a new doctor, specialty, date, time, and location",
+      "Click the create appointment button",
+      "Verify the new appointment appears in the appointments list"
+    ]
+  },
+  {
+    "id": "delete-appointment-flow",
+    "title": "Delete an appointment",
+    "description": "Verify a patient can delete an appointment from the dashboard",
+    "steps": [
+      "Open the application at /",
+      "Log in with ana.garcia@example.com and 123456",
+      "Click the delete action on an appointment card",
+      "Confirm the deletion prompt",
+      "Verify the appointment is removed from the dashboard"
+    ]
+  }
+]

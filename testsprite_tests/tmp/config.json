@@ -1,0 +1,19 @@
+{
+  "status": "init",
+  "type": "frontend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:5173/",
+  "loginUser": "ana.garcia@example.com",
+  "loginPassword": "123456",
+  "executionArgs": {
+    "projectName": "Sistema de Citas Medicas",
+    "projectPath": "c:\\Users\\ST\\OneDrive\\Escritorio\\Sistema de Citas Medicas",
+    "testIds": [],
+    "additionalInstruction": "Validate the login flow and the ability to create and delete appointments from the patient dashboard. Focus on key UI interactions and expected visible changes.",
+    "serverMode": "development",
+    "envs": {
+      "API_KEY": "sk-user-b3Sqw6g_NDSrNj1Xu8GLh5AotjTjc36lF4g0Mc6SihR1nciC7ZW6F7Ev4i-ar29UxgEaoHcDXYL1qQdd6rxkGQVhNXv6fEIpnPVJTY5QXxKPh1Hs8Oj1VkZj20f8M2O-x1o"
+    }
+  },
+  "serverPort": 51427
+}
